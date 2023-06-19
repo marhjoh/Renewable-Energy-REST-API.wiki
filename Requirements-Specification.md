@@ -1,0 +1,1 @@
+- [Use-Case diagram](https://git.gvk.idi.ntnu.no/course/prog2005/prog2005-2023-workspace/marhjoh/assignment-2/-/wikis/Use-Case-Diagram)
