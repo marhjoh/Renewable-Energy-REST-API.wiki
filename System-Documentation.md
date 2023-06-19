@@ -1,0 +1,5 @@
+- [Project structure](https://git.gvk.idi.ntnu.no/course/prog2005/prog2005-2023-workspace/marhjoh/assignment-2/-/wikis/Project-Structure)
+- [Endpoints](https://git.gvk.idi.ntnu.no/course/prog2005/prog2005-2023-workspace/marhjoh/assignment-2/-/wikis/Endpoints)
+- [Source code](https://git.gvk.idi.ntnu.no/course/prog2005/prog2005-2023-workspace/marhjoh/assignment-2)
+- [Group Dynamic](https://git.gvk.idi.ntnu.no/course/prog2005/prog2005-2023-workspace/marhjoh/assignment-2/-/wikis/Group-Dynamic)
+- [User manual](https://git.gvk.idi.ntnu.no/course/prog2005/prog2005-2023-workspace/marhjoh/assignment-2/-/blob/master/README.md)
